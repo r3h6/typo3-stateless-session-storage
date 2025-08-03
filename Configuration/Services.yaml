@@ -1,0 +1,11 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  R3H6\StatelessSessionStorage\:
+    resource: '../Classes/*'
+
+  # R3H6\StatelessSessionStorage\Session\Backend\CookieSessionBackend:
+  #   public: true
